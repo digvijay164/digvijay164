@@ -1,9 +1,8 @@
 # 💫 About Me:
 Hi there 👋, I'm Digvijay Desai
-Developer at Neo Veda | Senior Frontend Engineer | AI & ML Enthusiast
-I'm a passionate Sr. frontend Developer leading the charge at Neo Veda.
-My diverse background spans Full-Stack Web Development, complex 3D/AR/VR experiences using **ThreeJS** & **GSAP** I aim to bridge the gap between AI innovation and real-world application.
-
+Founder & CEO at Meta Global | Sr. Software Developer | AI & ML Enthusiast
+I'm an entrepreneur and passionate Sr. Software Developer leading the charge at Meta Global. As Founder & CEO, I focus on building AI-powered websites and applications, driving R&D in Deep Learning, LLMs, and Neural Networks, and mentoring the next generation of tech leaders.
+My diverse background spans Full-Stack Web Development, complex 3D/AR/VR experiences, and advanced AI/ML research. I aim to bridge the gap between AI innovation and real-world application.
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/digvijay-desai-a553892a0/) 
